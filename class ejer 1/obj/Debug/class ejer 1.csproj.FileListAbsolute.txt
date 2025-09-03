@@ -1,0 +1,8 @@
+D:\nelvin dragon\class ejer 1\class ejer 1\bin\Debug\class ejer 1.exe.config
+D:\nelvin dragon\class ejer 1\class ejer 1\bin\Debug\class ejer 1.exe
+D:\nelvin dragon\class ejer 1\class ejer 1\bin\Debug\class ejer 1.pdb
+D:\nelvin dragon\class ejer 1\class ejer 1\obj\Debug\class ejer 1.csproj.AssemblyReference.cache
+D:\nelvin dragon\class ejer 1\class ejer 1\obj\Debug\class ejer 1.csproj.CoreCompileInputs.cache
+D:\nelvin dragon\class ejer 1\class ejer 1\obj\Debug\class ejer 1.exe
+D:\nelvin dragon\class ejer 1\class ejer 1\obj\Debug\class ejer 1.pdb
+D:\nelvin dragon\class ejer 1\class ejer 1\obj\Debug\class ejer 1.exe.config
